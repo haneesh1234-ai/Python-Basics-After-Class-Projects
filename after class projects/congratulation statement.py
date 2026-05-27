@@ -6,7 +6,7 @@ print("First five letters in your greening are: ", greetings[0:5])
 
 
 YesOrNO =input("do you want to learn string slice? if yes please enter 'y' or 'yes'")
-Yes
+#yes
 if (YesOrNO == "y" or YesOrNO == "yes") :
     print("Great!!!")
     print("here is an example of slice in string")
@@ -14,5 +14,5 @@ if (YesOrNO == "y" or YesOrNO == "yes") :
     secondNum = int(input("give number of letters you want to print : "))
     print("here is the sliced string :",greetings[firstNum:secondNum])
     
-elif :
+else :
     print("ok then bye")

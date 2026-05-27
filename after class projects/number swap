@@ -1,0 +1,12 @@
+x = 5
+y = 67
+temp = 0
+
+temp = x
+
+x = y
+
+y = temp
+
+print("after swap  x : ", x)
+print("after swapx y : ", y)
